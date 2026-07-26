@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "hayabusa": {
+      "command": "python",
+      "args": ["server.py"],
+      "cwd": "C:/Users/Trega/ai-defense-labs/mcp-hayabusa"
+    }
+  },
+  "permissions": {
+    "allow": [
+      "mcp__hayabusa__scan_evtx",
+      "Bash(defuddle parse *)",
+      "Bash(claude mcp list)",
+      "Bash(where *)",
+      "Bash(command -v *)"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+# Raw EVTX exports - host-identifying data (hostnames, users, IPs), keep local only
+exercises/**/evtx/
+*.evtx
+
+# Exercise deliverables may reference lab host/user details - review before publishing.
+# Ignored by default; force-add (git add -f) a specific exercise's file once it's sanitized.
+exercises/**/findings.md
+exercises/**/report.md
+
+# Local-only Claude settings (machine-specific permissions)
+.claude/settings.local.json
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
